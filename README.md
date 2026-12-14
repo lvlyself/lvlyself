@@ -1,43 +1,51 @@
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:722F37&height=200&section=header&text=Hey!%20there,%20I'm%20Mayukha%20%F0%9F%91%8B&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Engineering%20Student%20%7C%20AI%20%26%20ML%20Enthusiast%20%7C%20Developer&descAlignY=60&descSize=16)
 
+<p align="center">
 
-\<p align="center">   \<a href="[https://github.com/lvlyself](https://github.com/lvlyself)">     \<img src="[https://img.shields.io/badge/GITHUB-lvlyself-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-lvlyself-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>   \</a>   \<a href="[https://github.com/lvlyself/Deep-Learning-Diabetic-Retinopathy-prediction-project](https://github.com/lvlyself/Deep-Learning-Diabetic-Retinopathy-prediction-project)">     \<img src="[https://img.shields.io/badge/FEATURED%20PROJECT-Explore-722F37?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/FEATURED%20PROJECT-Explore-722F37?style=for-the-badge\&logo=github\&logoColor=white)"/>   \</a> \</p>
+[![GitHub](https://img.shields.io/badge/GITHUB-lvlyself-181717?style=for-the-badge&logo=github)](https://github.com/lvlyself)
 
-\<p align="center">   \<i>✨ Learning, building, experimenting and turning ideas into reality.\</i> \</p>
+[![Featured Project](https://img.shields.io/badge/FEATURED_PROJECT-Explore-722F37?style=for-the-badge&logo=github)](https://github.com/lvlyself/Deep-Learning-Diabetic-Retinopathy-prediction-project)
+
+</p>
+
+<p align="center">
+  ✨ Learning, building, experimenting and turning ideas into reality.
+</p>
 
 ---
 
 ## 👩‍💻 About Me
 
-Hi! I'm **Mayukha**, an engineering student passionate about technology, programming and exploring the world of Artificial Intelligence.
+Hi! I'm **Mayukha**, an engineering student passionate about technology, programming and Artificial Intelligence.
 
-- 🎓 Engineering student with an interest in software development.
+- 🎓 Engineering student interested in software development.
 - 🧠 Exploring Artificial Intelligence, Machine Learning and Deep Learning.
+- 🔭 Working on a **Diabetic Retinopathy Prediction** project.
 - 💡 Interested in developing intelligent applications and solving real-world problems.
-- 🌱 Continuously learning new technologies and strengthening my technical skills.
+- 🌱 Continuously learning new technologies and improving my technical skills.
 - 🎯 My goal is to build meaningful projects and grow as a developer.
 
 ---
 
 ## 🛠️ Tech Stack & Tools
 
-### Programming Languages & Development
+### Programming Languages
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=python,java,html,css,js&perline=8](https://skillicons.dev/icons?i=python,java,html,css,js\&perline=8)" /> \</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
 ### Tools & Platforms
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode&perline=8](https://skillicons.dev/icons?i=git,github,vscode\&perline=8)" />
-\</p>
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
 ### Areas of Interest
 
-\<p align="left">
-&#x20; \<img src="[https://img.shields.io/badge/Artificial%20Intelligence-Exploring-8A2BE2?style=for-the-badge](https://img.shields.io/badge/Artificial%20Intelligence-Exploring-8A2BE2?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Machine%20Learning-Exploring-007ACC?style=for-the-badge](https://img.shields.io/badge/Machine%20Learning-Exploring-007ACC?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Deep%20Learning-Exploring-722F37?style=for-the-badge](https://img.shields.io/badge/Deep%20Learning-Exploring-722F37?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Streamlit-Applications-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-Applications-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)"/>
-\</p>
+![Artificial Intelligence](https://img.shields.io/badge/Artificial_Intelligence-Exploring-8A2BE2?style=for-the-badge)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-Exploring-007ACC?style=for-the-badge)
+![Deep Learning](https://img.shields.io/badge/Deep_Learning-Exploring-722F37?style=for-the-badge)
 
 ---
 
@@ -48,17 +56,12 @@ Hi! I'm **Mayukha**, an engineering student passionate about technology, program
 A deep-learning-based project focused on diabetic retinopathy prediction using retinal image analysis.
 
 **Key Technologies:**
-
 - Python
 - Deep Learning
 - Image Processing
 - Streamlit
 
-**Project Repository:**
-
-\<a href="[https://github.com/lvlyself/Deep-Learning-Diabetic-Retinopathy-prediction-project](https://github.com/lvlyself/Deep-Learning-Diabetic-Retinopathy-prediction-project)">
-&#x20; \<img src="[https://img.shields.io/badge/VIEW%20PROJECT-Explore%20Repository-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW%20PROJECT-Explore%20Repository-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</a>
+[![View Project](https://img.shields.io/badge/VIEW_PROJECT-Explore_Repository-181717?style=for-the-badge&logo=github)](https://github.com/lvlyself/Deep-Learning-Diabetic-Retinopathy-prediction-project)
 
 ---
 
@@ -84,18 +87,10 @@ I'm always excited to explore new opportunities, collaborate with others and wor
 
 ## 🤝 Let's Connect
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/lvlyself](https://github.com/lvlyself)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
-&#x20; \</a>
-\</p>
+[![GitHub](https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github)](https://github.com/lvlyself)
 
-\<p align="center">
-&#x20; 💬 Always open to learning, collaboration and new opportunities!
-\</p>
+💬 Always open to learning, collaboration and new opportunities!
 
-\<p align="center">
-&#x20; ⭐ Thanks for visiting my profile. Feel free to explore my repositories!
-\</p>
+⭐ Thanks for visiting my profile. Feel free to explore my repositories!
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:722F37,100:141E30&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:722F37,100:141E30\&height=120\&section=footer)" width="100%"/>
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:722F37,100:141E30&height=120&section=footer)
