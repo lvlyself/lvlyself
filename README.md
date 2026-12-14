@@ -20,7 +20,6 @@ Hi! I'm **Mayukha**, an engineering student passionate about technology, program
 
 - 🎓 Engineering student interested in software development.
 - 🧠 Exploring Artificial Intelligence, Machine Learning and Deep Learning.
-- 🔭 Working on a **Diabetic Retinopathy Prediction** project.
 - 💡 Interested in developing intelligent applications and solving real-world problems.
 - 🌱 Continuously learning new technologies and improving my technical skills.
 - 🎯 My goal is to build meaningful projects and grow as a developer.
