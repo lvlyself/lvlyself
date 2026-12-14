@@ -1,4 +1,4 @@
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:722F37&height=200&section=header&text=Hey!%20there,%20I'm%20Mayukha%20%F0%9F%91%8B&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Engineering%20Student%20%7C%20AI%20%26%20ML%20Enthusiast%20%7C%20Developer&descAlignY=60&descSize=16)
+![Mayukha Banner](https://capsule-render.vercel.app/api?type=wave&color=0:141E30,100:722F37&height=220&section=header&text=Hey%20there%2C%20I%27m%20Mayukha&fontSize=38&fontColor=ffffff&animation=fadeIn)
 
 <p align="center">
 
